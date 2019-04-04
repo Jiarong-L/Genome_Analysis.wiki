@@ -83,6 +83,8 @@ Make link to the raw data and save the results. For each task start a new folder
 
 ## 6 Time scale
 Follow the timeline of Metagenomics project in Appendix III of LabManual. If have time, do extra tasks. If not, skip extra tasks.
+<br/>
+At first, can do assembly of DNA and RNA (using the provided trimmed data) and trimming at the same time. 
 
 
 
