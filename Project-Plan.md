@@ -43,14 +43,14 @@ Count aligned short-reads of RNA-seq against the predicted gene models. Test dif
 ## 3 What to do in this project (according to LabManual)
 
 #### Data on hand: 'mark with 6'
-
-* illumina_data: 
-  * SRR6058604_scaffold_06.1P.fastq.gz
+https://www.ncbi.nlm.nih.gov/sra for details
+* illumina_data: - Musang King fruit stalk
+  * SRR6058604_scaffold_06.1P.fastq.gz 
   * SRR6058604_scaffold_06.1U.fastq.gz  
   * SRR6058604_scaffold_06.2P.fastq.gz  
   * SRR6058604_scaffold_06.2U.fastq.gz  
 
-* pacbio_data:
+* pacbio_data: - Musang King fruit stalk
   * SRR6037732_scaffold_06.fq.gz
 
 * transcriptome : 
