@@ -44,12 +44,20 @@ Count aligned short-reads of RNA-seq against the predicted gene models. Test dif
 
 #### Data on hand: 'mark with 6'
 
-illumina_data: scaffold
+* illumina_data: 
+  * SRR6058604_scaffold_06.1P.fastq.gz
+  * SRR6058604_scaffold_06.1U.fastq.gz  
+  * SRR6058604_scaffold_06.2P.fastq.gz  
+  * SRR6058604_scaffold_06.2U.fastq.gz  
 
-pacbio_data: scaffold
+* pacbio_data:
+  * SRR6037732_scaffold_06.fq.gz
 
-transcriptome : trimmed & untrimmed, both scaffold
+* transcriptome : 
+  * trimmed
+  * untrimmed
 
+#### Tasks
 * Genome assembly of PacBio reads - CANU, `Redundans, Arrow`
   * Assembly with different parameters (do at last/ meanwhile)
   * Genome size and ploidy(while waiting for assembly result) - Jellyfish
