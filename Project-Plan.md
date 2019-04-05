@@ -44,7 +44,7 @@ Count aligned short-reads of RNA-seq against the predicted gene models. Test dif
 
 #### Data on hand: 'mark with 6'
 https://www.ncbi.nlm.nih.gov/sra for details
-* illumina_data: - Musang King fruit stalk
+* illumina_data: - Musang King fruit stalk  paired/unpaired, forword/backword
   * SRR6058604_scaffold_06.1P.fastq.gz 
   * SRR6058604_scaffold_06.1U.fastq.gz  
   * SRR6058604_scaffold_06.2P.fastq.gz  
@@ -56,24 +56,24 @@ https://www.ncbi.nlm.nih.gov/sra for details
 * transcriptome : 
   * trimmed
     * SRR6040092_scaffold_06.1.fastq.gz
+    * SRR6040092_scaffold_06.2.fastq.gz -RNA-seq of Durio zibethinus Musang King: leaf
     * SRR6040097_scaffold_06.1.fastq.gz
-    * SRR6040092_scaffold_06.2.fastq.gz
-    * SRR6040097_scaffold_06.2.fastq.gz
+    * SRR6040097_scaffold_06.2.fastq.gz -RNA-seq of Durio zibethinus Musang King: aril 3
     * SRR6040093_scaffold_06.1.fastq.gz
+    * SRR6040093_scaffold_06.2.fastq.gz -RNA-seq of Durio zibethinus Musang King: root
     * SRR6156066_scaffold_06.1.fastq.gz
-    * SRR6040093_scaffold_06.2.fastq.gz
-    * SRR6156066_scaffold_06.2.fastq.gz
+    * SRR6156066_scaffold_06.2.fastq.gz -RNA-seq of Durio zibethinus Monthong: aril 2
     * SRR6040094_scaffold_06.1.fastq.gz
+    * SRR6040094_scaffold_06.2.fastq.gz -RNA-seq of Durio zibethinus Musang King: aril 2
     * SRR6156067_scaffold_06.1.fastq.gz
-    * SRR6040094_scaffold_06.2.fastq.gz
-    * SRR6156067_scaffold_06.2.fastq.gz
+    * SRR6156067_scaffold_06.2.fastq.gz -RNA-seq of Durio zibethinus Monthong: aril 3
     * SRR6040096_scaffold_06.1.fastq.gz
+    * SRR6040096_scaffold_06.2.fastq.gz -RNA-seq of Durio zibethinus Musang King: stem
     * SRR6156069_scaffold_06.1.fastq.gz
-    * SRR6040096_scaffold_06.2.fastq.gz
-    * SRR6156069_scaffold_06.2.fastq.gz
+    * SRR6156069_scaffold_06.2.fastq.gz -RNA-seq of Durio zibethinus Monthong: aril 1
   * untrimmed
-    * SRR6040095_scaffold_06.1.fastq.gz
-    * SRR6040095_scaffold_06.2.fastq.gz
+    * SRR6040095_scaffold_06.1.fastq.gz -RNA-seq of Durio zibethinus Musang King: aril 1
+    * SRR6040095_scaffold_06.2.fastq.gz -RNA-seq of Durio zibethinus Musang King: aril 1
 
 
 
@@ -104,7 +104,7 @@ Make link to the raw data and save the results. For each task start a new folder
 ## 6 Time scale
 Follow the timeline of Metagenomics project in Appendix III of LabManual. If have time, do extra tasks. If not, skip extra tasks.
 <br/>
-At first, can do assembly of DNA and RNA (using the provided trimmed data) and trimming at the same time. 
+At first, do k-mer to find out genome size. Can do assembly of DNA and trimming at the same time, then do assembly of RNA (using the provided trimmed data). 
 
 
 
