@@ -55,7 +55,27 @@ https://www.ncbi.nlm.nih.gov/sra for details
 
 * transcriptome : 
   * trimmed
+    * SRR6040092_scaffold_06.1.fastq.gz
+    * SRR6040097_scaffold_06.1.fastq.gz
+    * SRR6040092_scaffold_06.2.fastq.gz
+    * SRR6040097_scaffold_06.2.fastq.gz
+    * SRR6040093_scaffold_06.1.fastq.gz
+    * SRR6156066_scaffold_06.1.fastq.gz
+    * SRR6040093_scaffold_06.2.fastq.gz
+    * SRR6156066_scaffold_06.2.fastq.gz
+    * SRR6040094_scaffold_06.1.fastq.gz
+    * SRR6156067_scaffold_06.1.fastq.gz
+    * SRR6040094_scaffold_06.2.fastq.gz
+    * SRR6156067_scaffold_06.2.fastq.gz
+    * SRR6040096_scaffold_06.1.fastq.gz
+    * SRR6156069_scaffold_06.1.fastq.gz
+    * SRR6040096_scaffold_06.2.fastq.gz
+    * SRR6156069_scaffold_06.2.fastq.gz
   * untrimmed
+    * SRR6040095_scaffold_06.1.fastq.gz
+    * SRR6040095_scaffold_06.2.fastq.gz
+
+
 
 #### Tasks
 * Genome assembly of PacBio reads - CANU, `Redundans, Arrow`
