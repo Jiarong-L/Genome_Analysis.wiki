@@ -102,7 +102,7 @@ Largely the result should be similar to the original paper. There could be sligh
 Make link to the raw data and save the results. For each task start a new folder, name the folder indicating the task name. For each of the task, build folder by date in case to do analysis again. Within the folder, name the result files. If possible, record which file come from what action on which file.
 
 ## 6 Time scale
-Follow the timeline of Metagenomics project in Appendix III of LabManual. If have time, do extra tasks. If not, skip extra tasks.
+Follow the timeline in Appendix III of LabManual. If have time, do extra tasks. If not, skip extra tasks.
 <br/>
 At first, do k-mer to find out genome size. Can do assembly of DNA and trimming at the same time, then do assembly of RNA (using the provided trimmed data). 
 
