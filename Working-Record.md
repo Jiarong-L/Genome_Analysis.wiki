@@ -1,0 +1,10 @@
+## Genome Assembly
+Using sbatch_canu_27m.sh. Get a folder in /domus/h1/jili0178/GA2019/analyses_results/01_assemblyDNA, folder name durian_pacbio_0411_27m
+## K-mer and Genome Size prediction
+Use jellyfish, see wrong code-kmer_bashdraft.txt. Get bad result, counted genome far from provided one. Deleted results to save room.
+## Assembly Polish
+Use sbatch_pilon_27m_0427.sh. Get a fasta file in the folder.
+## Trimming
+Plan to use trim_galore, but LabManual infers trimmomatic. Command line see trimmomatic.txt.
+## RNA Assembly
+First use bowtie2 to build index. Then mapping using tophat. Then sort tophat result. Use sorted result to Trinity.
