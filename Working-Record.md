@@ -10,4 +10,4 @@ Plan to use trim_galore, but LabManual infers trimmomatic. Command line see trim
 First use bowtie2 to build index. Then mapping using tophat. Then sort tophat result. Use sorted result to Trinity. Using trinity.sh
 * Seperate sorted tophat results--8 bam files
 * Merge sorted tophat results to one file, and sort it--1 bam file
-Actions see merge_sorted_tophat.txt
+(Actions see merge_sorted_tophat.txt)
