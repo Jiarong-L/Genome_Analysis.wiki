@@ -11,5 +11,5 @@ First use bowtie2 to build index. Then mapping using tophat. Then sort tophat re
  Using trinity.sh <br />
 There's an untedted improve sbatch file to it: trinity_improve.sh
 * Seperate sorted tophat results--8 bam files
-* Merge sorted tophat results to one file, and sort it--1 bam file
-* (Actions see merge_sorted_tophat.txt)
+* Merge sorted tophat results to one file, and sort it--1 bam file（GIVE UP DUE TO LACK OF ROOM, TRY AT THE END）
+* (Actions see merge_sorted_tophat.txt)(DELETED MERGED AND MERGED_SORTED)
