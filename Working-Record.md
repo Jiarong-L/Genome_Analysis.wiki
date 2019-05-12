@@ -14,3 +14,9 @@ There's an untedted improve sbatch file to it: trinity_improve.sh
 * Merge sorted tophat results to one file, and sort it--1 bam file
 * (Actions see merge_sorted_tophat.txt)
 * use only SRR6040092:leaf SRR6040093:root SRR6040096:stem SRR6040097:aril 3
+## DNA assembly quality check
+Using Quast. Result shows Pilon didn't improve CANU result much. (Almost changed nothing)
+## Maker
+following
+* https://reslp.github.io/blog/My-MAKER-Pipeline/
+* (not in english)http://www.chenlianfu.com/?p=2323
