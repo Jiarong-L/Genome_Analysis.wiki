@@ -16,6 +16,8 @@ There's an untedted improve sbatch file to it: trinity_improve.sh
 * use only SRR6040092:leaf SRR6040093:root SRR6040096:stem SRR6040097:aril 3
 ## DNA assembly quality check
 Using Quast. Result shows Pilon didn't improve CANU result much. (Almost changed nothing)
+## RNA assembly qualty check
+following http://deweylab.biostat.wisc.edu/detonate/rsem-eval.html but failed，then turn to transrate，can't use reads
 ## Maker
 following
 * https://reslp.github.io/blog/My-MAKER-Pipeline/
