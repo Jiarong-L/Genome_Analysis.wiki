@@ -19,4 +19,6 @@ Using Quast. Result shows Pilon didn't improve CANU result much. (Almost changed
 ## Maker
 following
 * https://reslp.github.io/blog/My-MAKER-Pipeline/
-* (not in english)http://www.chenlianfu.com/?p=2323
+* (neglect it)https://www.jianshu.com/p/9ef16e63977b
+* (neglect it)https://www.jianshu.com/p/679bd6bb0ea4
+* (neglect it)http://www.chenlianfu.com/?p=2323
