@@ -17,7 +17,7 @@ There's an untedted improve sbatch file to it: trinity_improve.sh
 ## DNA assembly quality check
 Using Quast. Result shows Pilon didn't improve CANU result much. (Almost changed nothing)
 ## RNA assembly qualty check
-following http://deweylab.biostat.wisc.edu/detonate/rsem-eval.html but failed，then turn to transrate，can't use reads
+Tried both detonate and transrate, both doesn't work, error both due to the fastq.gz, very weird. 
 ## Maker
 following
 * https://reslp.github.io/blog/My-MAKER-Pipeline/
