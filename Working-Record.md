@@ -27,3 +27,4 @@ following
 * 1st round: DNA assembly(fasta) & RNA assembly(fasta) as input
 * training on 1st round's output
 * 2nd round: DNA assembly(fasta) & the 3 trainning results as input
+* can repeat to train snaphmm & augustus, but not this time
