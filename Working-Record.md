@@ -28,4 +28,4 @@ following
 * training on 1st round's output
 * 2nd round: DNA assembly(fasta) & the 3 trainning results as input
 * can repeat to train snaphmm & augustus, but not this time
-the sbatch to run optimize_augustus.pl may not complete, but it doesn't matter, since it is used to optimize the parameter. A complete iterate may take days. JUST don't forget to run the following command in that sbatch.
+* the sbatch to run optimize_augustus.pl may not complete, but it doesn't matter, since it is used to optimize the parameter. A complete iterate may take days. JUST don't forget to run the following command in that sbatch.
