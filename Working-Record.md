@@ -24,3 +24,6 @@ following
 * (neglect it)https://www.jianshu.com/p/9ef16e63977b
 * (neglect it)https://www.jianshu.com/p/679bd6bb0ea4
 * (neglect it)http://www.chenlianfu.com/?p=2323
+* 1st round: DNA assembly(fasta) & RNA assembly(fasta) as input
+* training on 1st round's output
+* 2nd round: DNA assembly(fasta) & the 3 trainning results as input
