@@ -30,6 +30,6 @@ following
 * can repeat to train snaphmm & augustus, but not this time
 * the sbatch to run optimize_augustus.pl may not complete, but it doesn't matter, since it is used to optimize the parameter. A complete iterate may take days. JUST don't forget to run the following command in that sbatch.
 ## IGV
-pilon_out_0427.fa
-merged_sorted.bam (must be in the same directory with merged_sorted.bam.bai)
-gff file(the anotation)
+* pilon_out_0427.fa
+* merged_sorted.bam (must be in the same directory with merged_sorted.bam.bai)
+* gff file(the anotation)
