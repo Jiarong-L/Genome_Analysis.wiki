@@ -1,5 +1,5 @@
 ## 1 Aim of this Lab Project
-This project aims to reproduce part of the researches in the referencing paper. Main task is to assembly the genome and transcriptom, do annotation and compare the difference in gene expression of fruit and non-fruit part of D. zibethinus Musang King cultivar.
+This project aims to reproduce part of the researches in the referencing paper. Main tasks are to assembly the genome and transcriptom, do annotation and compare the difference in gene expression of fruit and non-fruit part of D. zibethinus Musang King cultivar.
 ## 2 Data provided (scanffold 6)[Details](https://www.ncbi.nlm.nih.gov/sra)
 * illumina_data: - Musang King fruit stalk  paired/unpaired, forword/backword
   * SRR6058604_scaffold_06.1P.fastq.gz 
@@ -35,7 +35,7 @@ Work flow see: [Link](https://github.com/Jiarong000/Genome_Analysis/blob/master/
 * Structural Annotation -MAKER
 * Functional Annotation -eggNOGmapper
 * Differential Expression -Htseq & R's Deseq
-## 4 Expected result
+## 4 Expected result [Working Record](https://github.com/Jiarong000/Genome_Analysis/wiki/Working-Record)
 * Quality report of Raw Data
 * Polished Genome Assembly
 * Transcriptom Assembly
