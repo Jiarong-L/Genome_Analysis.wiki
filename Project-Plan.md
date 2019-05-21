@@ -35,17 +35,17 @@ Work flow see: [Link](https://github.com/Jiarong000/Genome_Analysis/blob/master/
 * Structural Annotation -MAKER
 * Functional Annotation -eggNOGmapper
 * Differential Expression -Htseq & R's Deseq
-## 4 Expected result: [Working Record](https://github.com/Jiarong000/Genome_Analysis/wiki/Working-Record), [Final Report](xxxxx)
-* Quality report of Raw Data[see](xx)
+## 4 Expected result: [Working Record](https://github.com/Jiarong000/Genome_Analysis/wiki/Working-Record), [Result Folder](https://github.com/Jiarong000/Genome_Analysis/tree/master/Result)
+* Quality report of Raw Data [see 00]
 * K-mer distribution & Genome size[see](xxx)
 * Polished Genome Assembly
 * Transcriptom Assembly
-* Quality report of Assembly[see](xxx)
+* Quality report of Assembly[see 05]
 * Structural Annotation file
-* Function Annotation report[see](xxx)
-* Differential expression report[see](xxx)
+* Function Annotation report[see](http://eggnogdb.embl.de/#/app/emapper?jobname=MM_8IFoTk)
+* Differential expression report [see 08]
 ## 5 Data Management
-See : [Link](xxx)
+See : [Link](https://github.com/Jiarong000/Genome_Analysis/blob/master/data/Data_Management.png)
 ## 6 Time scale
 Follow the timeline in Appendix III of LabManual. Do Analusys according to the order in '3 Analysys to do'. Working both within and outside lab time.
 ## 7 References
