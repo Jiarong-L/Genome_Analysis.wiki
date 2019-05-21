@@ -9,27 +9,18 @@
 * pacbio_data: - Musang King fruit stalk
   * SRR6037732_scaffold_06.fq.gz
 
-* transcriptome : 
+* transcriptome (RNA-seq of Durio zibethinus Musang King): 
   * trimmed
-    * SRR6040092_scaffold_06.1.fastq.gz
-    * SRR6040092_scaffold_06.2.fastq.gz -RNA-seq of Durio zibethinus Musang King: leaf
-    * SRR6040097_scaffold_06.1.fastq.gz
-    * SRR6040097_scaffold_06.2.fastq.gz -RNA-seq of Durio zibethinus Musang King: aril 3
-    * SRR6040093_scaffold_06.1.fastq.gz
-    * SRR6040093_scaffold_06.2.fastq.gz -RNA-seq of Durio zibethinus Musang King: root
-    * SRR6156066_scaffold_06.1.fastq.gz
-    * SRR6156066_scaffold_06.2.fastq.gz -RNA-seq of Durio zibethinus Monthong: aril 2
-    * SRR6040094_scaffold_06.1.fastq.gz
-    * SRR6040094_scaffold_06.2.fastq.gz -RNA-seq of Durio zibethinus Musang King: aril 2
-    * SRR6156067_scaffold_06.1.fastq.gz
-    * SRR6156067_scaffold_06.2.fastq.gz -RNA-seq of Durio zibethinus Monthong: aril 3
-    * SRR6040096_scaffold_06.1.fastq.gz
-    * SRR6040096_scaffold_06.2.fastq.gz -RNA-seq of Durio zibethinus Musang King: stem
-    * SRR6156069_scaffold_06.1.fastq.gz
-    * SRR6156069_scaffold_06.2.fastq.gz -RNA-seq of Durio zibethinus Monthong: aril 1
+    * SRR6040092_scaffold_06.1.fastq.gz, SRR6040092_scaffold_06.2.fastq.gz   - leaf
+    * SRR6040097_scaffold_06.1.fastq.gz, SRR6040097_scaffold_06.2.fastq.gz   - aril 3
+    * SRR6040093_scaffold_06.1.fastq.gz, SRR6040093_scaffold_06.2.fastq.gz   - root
+    * SRR6156066_scaffold_06.1.fastq.gz, SRR6156066_scaffold_06.2.fastq.gz   - aril 2
+    * SRR6040094_scaffold_06.1.fastq.gz, SRR6040094_scaffold_06.2.fastq.gz   - aril 2
+    * SRR6156067_scaffold_06.1.fastq.gz, SRR6156067_scaffold_06.2.fastq.gz   - aril 3
+    * SRR6040096_scaffold_06.1.fastq.gz, SRR6040096_scaffold_06.2.fastq.gz   - stem
+    * SRR6156069_scaffold_06.1.fastq.gz, SRR6156069_scaffold_06.2.fastq.gz   - aril 1
   * untrimmed
-    * SRR6040095_scaffold_06.1.fastq.gz -RNA-seq of Durio zibethinus Musang King: aril 1
-    * SRR6040095_scaffold_06.2.fastq.gz -RNA-seq of Durio zibethinus Musang King: aril 1
+    * SRR6040095_scaffold_06.1.fastq.gz, SRR6040095_scaffold_06.2.fastq.gz   - aril 1
 ## 3 Analysys to do
 Work flow see: [Link](https://github.com/Jiarong000/Genome_Analysis/blob/master/Workflow.png)
 * Reads Quality Check -FastQC
@@ -44,6 +35,13 @@ Work flow see: [Link](https://github.com/Jiarong000/Genome_Analysis/blob/master/
 * Functional Annotation -eggNOGmapper
 * Differential Expression -Htseq & R's Deseq
 ## 4 Expected result
+* Quality report of Raw Data
+* Polished Genome Assembly
+* Transcriptom Assembly
+* Quality report of Assembly
+* Structural Annotation file
+* Function Annotation report
+* Differential expression report
 ## 5 Data Management
 See : [Link](xxx)
 ## 6 Time scale
