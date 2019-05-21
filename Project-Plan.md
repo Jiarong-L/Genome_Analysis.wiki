@@ -31,6 +31,7 @@
     * SRR6040095_scaffold_06.1.fastq.gz -RNA-seq of Durio zibethinus Musang King: aril 1
     * SRR6040095_scaffold_06.2.fastq.gz -RNA-seq of Durio zibethinus Musang King: aril 1
 ## 3 Analysys to do
+Work flow see: [Link](https://github.com/Jiarong000/Genome_Analysis/blob/master/Workflow.png)
 * Reads Quality Check -FastQC
 * Analyses Genome Length -Jellyfish
 * Genome Assembly -CANU
