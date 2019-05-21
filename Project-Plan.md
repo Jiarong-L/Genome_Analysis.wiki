@@ -43,3 +43,10 @@ Work flow see: [Link](https://github.com/Jiarong000/Genome_Analysis/blob/master/
 * Structural Annotation -MAKER
 * Functional Annotation -eggNOGmapper
 * Differential Expression -Htseq & R's Deseq
+## 4 Expected result
+## 5 Data Management
+See : [Link](xxx)
+## 6 Time scale
+Follow the timeline in Appendix III of LabManual. Do Analusys according to the order in '3 Analysys to do'. Working both within and outside lab time.
+## 7 References
+Teh B T , Lim K , Yong C H , et al. The draft genome of tropical fruit durian (Durio zibethinus)[J]. Nature Genetics, 2017.
