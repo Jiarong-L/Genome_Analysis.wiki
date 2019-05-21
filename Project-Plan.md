@@ -23,7 +23,7 @@ This project aims to reproduce part of the researches in the referencing paper. 
   * untrimmed
     * SRR6040095_scaffold_06.1.fastq.gz, SRR6040095_scaffold_06.2.fastq.gz   - aril 1
 ## 3 Analysys to do
-Work flow see: [Link](https://github.com/Jiarong000/Genome_Analysis/blob/master/Workflow.png)
+Work flow see: [Link](https://github.com/Jiarong000/Genome_Analysis/blob/master/code/Workflow.png)
 * Reads Quality Check -FastQC
 * Analyses Genome Length -Jellyfish
 * Genome Assembly -CANU
