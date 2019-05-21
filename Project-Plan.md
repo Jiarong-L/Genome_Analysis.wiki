@@ -1,6 +1,5 @@
 ## 1 Aim of this Lab Project
-## 2 Data provided (scanffold 6)
-https://www.ncbi.nlm.nih.gov/sra for details
+## 2 Data provided (scanffold 6)[Details](https://www.ncbi.nlm.nih.gov/sra)
 * illumina_data: - Musang King fruit stalk  paired/unpaired, forword/backword
   * SRR6058604_scaffold_06.1P.fastq.gz 
   * SRR6058604_scaffold_06.1U.fastq.gz  
