@@ -37,7 +37,7 @@ Work flow see: [Link](https://github.com/Jiarong000/Genome_Analysis/blob/master/
 * Differential Expression -Htseq & R's Deseq
 ## 4 Expected result: [Working Record](https://github.com/Jiarong000/Genome_Analysis/wiki/Working-Record), [Final Report](xxxxx)
 * Quality report of Raw Data[see](xx)
-* K-mer distribution & Genome size
+* K-mer distribution & Genome size[see](xxx)
 * Polished Genome Assembly
 * Transcriptom Assembly
 * Quality report of Assembly[see](xxx)
