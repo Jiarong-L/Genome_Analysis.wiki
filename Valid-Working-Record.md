@@ -21,7 +21,7 @@ First use bowtie2 to build index. Then mapping using tophat. Then sort tophat re
 * training AUGUSTUS on 2nd round's output, then run 3rd round
 * When training AUGUSTUS, the sbatch to run optimize_augustus.pl may not complete, but it doesn't matter, since it is used to optimize the parameter. A complete iterate may take days. JUST don't forget to run the following command in that sbatch.
 ##### Reality:
-* output of the 2nd round doesn't meet my expection (that there's no possible gene on scanffold 6), same happened when running only AUGUSTUS. So use the output of 1st round for the next step, because I've already used up too many resources in UPPMAX.
+* Output of the 2nd round doesn't meet my expection (that there's no possible gene on scanffold 6), same happened when running only AUGUSTUS. So use the output of 1st round for the next step, because I've already used up too many resources in UPPMAX.
 ## Functional annotation
 Use eggnogdb's website. Used 'DIAMOND', since HMMER doesn't work for my input.
 ## IGV to see
