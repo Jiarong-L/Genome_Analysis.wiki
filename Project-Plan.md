@@ -33,7 +33,7 @@ Work flow see: [Link](https://github.com/Jiarong000/Genome_Analysis/blob/master/
 * Structural Annotation -MAKER
 * Functional Annotation -eggNOGmapper
 * Differential Expression -Htseq & R's Deseq
-## 4 Expected result: [Working Record](https://github.com/Jiarong000/Genome_Analysis/wiki/Working-Record), [Result Folder](https://github.com/Jiarong000/Genome_Analysis/tree/master/Result)
+## 4 Expected result: [Valid Working Record](https://github.com/Jiarong000/Genome_Analysis/wiki/Valid-Working-Record), [Result Folder](https://github.com/Jiarong000/Genome_Analysis/tree/master/Result)
 * Quality report of Raw Data [see 00]
 * K-mer distribution & Genome size [see](https://github.com/Jiarong000/Genome_Analysis/blob/master/Result/00_Jellyfish_Report.pdf)
 * Polished Genome Assembly
