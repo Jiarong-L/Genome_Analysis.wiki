@@ -24,7 +24,8 @@ First use bowtie2 to build index. Then mapping using tophat. Then sort tophat re
 * Output of the 2nd round doesn't meet my expection (that there's no possible gene on scanffold 6), same happened when running only AUGUSTUS. So use the output of 1st round for the next step, because I've already used up too many resources in UPPMAX.
 ## Functional annotation
 Use eggnogdb's website. Used 'DIAMOND', since HMMER doesn't work for my input.
-## IGV to see
+## IGV
+Using:
 * pilon_out_0427.fa
 * merged_sorted.bam (must be in the same directory with merged_sorted.bam.bai)
 * gff file(the anotation)
