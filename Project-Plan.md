@@ -33,15 +33,15 @@ Work flow see: [Link](https://github.com/Jiarong000/Genome_Analysis/blob/master/
 * Structural Annotation -MAKER
 * Functional Annotation -eggNOGmapper
 * Differential Expression -Htseq & R's Deseq
-## 4 Expected result: [Valid Working Record](https://github.com/Jiarong000/Genome_Analysis/wiki/Valid-Working-Record), [Result Folder](https://github.com/Jiarong000/Genome_Analysis/tree/master/Result)
-* Quality report of Raw Data [see 00]
-* K-mer distribution & Genome size [see](https://github.com/Jiarong000/Genome_Analysis/blob/master/Result/00_Jellyfish_Report.pdf)
+## 4 Expected result:
+* Quality report of Raw Data
+* K-mer distribution & Genome size
 * Polished Genome Assembly
 * Transcriptom Assembly
-* Quality report of Assembly[see 05]
+* Quality report of Assembly
 * Structural Annotation file
-* Function Annotation report [see](http://eggnogdb.embl.de/#/app/emapper?jobname=MM_8IFoTk)
-* Differential expression report [see 08]
+* Function Annotation report
+* Differential expression report
 ## 5 Data Management
 See : [Link](https://github.com/Jiarong000/Genome_Analysis/blob/master/data/Data_Management.png)
 ## 6 Time scale
