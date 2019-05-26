@@ -1,8 +1,8 @@
-<img src="https://github.com/Jiarong000/Genome_Analysis/blob/master/Result/NEGLECT/Picture%20for%20Mannual%20Questions/1.png" width = 70% height = 70% div align=center/>
+<img src="https://github.com/Jiarong000/Genome_Analysis/blob/master/Result/NEGLECT/Picture%20for%20Mannual%20Questions/1.png" width = 100% height = 100% div align=center/>
 <br\>
 Take an example of my trimmed RNA-seq Illumina:
 <br\>
-<img src="https://github.com/Jiarong000/Genome_Analysis/blob/master/Result/NEGLECT/Picture%20for%20Mannual%20Questions/123.png" width = 60% height = 60% div align=left/>
+<img src="https://github.com/Jiarong000/Genome_Analysis/blob/master/Result/NEGLECT/Picture%20for%20Mannual%20Questions/123.png" width = 100% height = 100% div align=left/>
 
 There are 4 lines. Line 1 begins with '@' followed by a sequence identifier and optional descriptions. Line 2 is the raw sequence letters. Line 3 begins with '+', can be empty or followed by the same sequence identifier and description again. Line 4 shows the quality, each symbol represents the quality of corresponding base, in my case the data is in medium quality.   
 
@@ -11,7 +11,7 @@ The data before trimming is from NCBI SRA, after trimming it’s still in the sa
 According to the FastQC report, there could be some issues. My data is trimmed, so Per base sequence quality, Per Sequence Quality Scores and Per base N content are nice. But content distribution (Per Base Sequence Content, Per Base GC Content) turns ‘Red’, which could be caused by overrepresented sequence, indicates the possible bias in PCR replicate. If so, this could influence the following differential analyses. But it could also due to the real differential expression.   
 
 
-<img src="https://github.com/Jiarong000/Genome_Analysis/blob/master/Result/NEGLECT/Picture%20for%20Mannual%20Questions/2.png" width = 70% height = 70% div align=center/>
+<img src="https://github.com/Jiarong000/Genome_Analysis/blob/master/Result/NEGLECT/Picture%20for%20Mannual%20Questions/2.png" width = 100% height = 100% div align=center/>
 
 I implement trimmamotic on SRR6040095_scaffold_06.1 and 06.2, using the paired end mode (PE), remove bases with quality below 3 started from 5’ end (LEADING:3), remove bases with quality below 3 started from 3’ end (TRAILING:3), set the size of sliding window to 4, and cutoff when average quality below 20 (SLIDINGWINDOW:4:20), if reads after cutoff is shorter than 50bp, discard this read (MINLEN:50).    
 
@@ -22,7 +22,7 @@ The quality of my data after trimmed improved in N base rate and sequence qualit
 
 
 
-<img src="https://github.com/Jiarong000/Genome_Analysis/blob/master/Result/NEGLECT/Picture%20for%20Mannual%20Questions/3.png" width = 70% height = 70% div align=center/>
+<img src="https://github.com/Jiarong000/Genome_Analysis/blob/master/Result/NEGLECT/Picture%20for%20Mannual%20Questions/3.png" width = 100% height = 100% div align=center/>
 
 According to CANU’s documentation, it will report the histogram of read lengths, the histogram or k-mer in the raw and corrected reads, the summary of corrected data, summary of overlaps, and the summary of contig lengths.    
 
@@ -45,7 +45,7 @@ I didn’t see any in my CANU output fasta, but there could be: U (for RNA), R (
 
 
 
-<img src="https://github.com/Jiarong000/Genome_Analysis/blob/master/Result/NEGLECT/Picture%20for%20Mannual%20Questions/4.png" width = 70% height = 70% div align=center/>
+<img src="https://github.com/Jiarong000/Genome_Analysis/blob/master/Result/NEGLECT/Picture%20for%20Mannual%20Questions/4.png" width = 100% height = 100% div align=center/>
 
 N50 means the sequence length of the shortest contig at 50% of the total genome length. N90 is 90%. Longer N50 may indicate a better assembly quality, but it’s not absolute. When summarizing quality, a fine way might be to compare with the ‘correct assembly’, but it usually doesn’t exist. So, it is better to combine the result of every measurement together.     
 
@@ -58,14 +58,14 @@ I think my assembly is worse than the public one, because in paper the researche
 
 
 
-<img src="https://github.com/Jiarong000/Genome_Analysis/blob/master/Result/NEGLECT/Picture%20for%20Mannual%20Questions/5.png" width = 70% height = 70% div align=center/>
+<img src="https://github.com/Jiarong000/Genome_Analysis/blob/master/Result/NEGLECT/Picture%20for%20Mannual%20Questions/5.png" width = 100% height = 100% div align=center/>
 [Didn’t have this task in Paper 5.]
 
 
-<img src="https://github.com/Jiarong000/Genome_Analysis/blob/master/Result/NEGLECT/Picture%20for%20Mannual%20Questions/6.png" width = 70% height = 70% div align=center/>
+<img src="https://github.com/Jiarong000/Genome_Analysis/blob/master/Result/NEGLECT/Picture%20for%20Mannual%20Questions/6.png" width = 100% height = 100% div align=center/>
 [Didn’t have this task in Paper 5.]
 
-<img src="https://github.com/Jiarong000/Genome_Analysis/blob/master/Result/NEGLECT/Picture%20for%20Mannual%20Questions/7.png" width = 70% height = 70% div align=center/>
+<img src="https://github.com/Jiarong000/Genome_Analysis/blob/master/Result/NEGLECT/Picture%20for%20Mannual%20Questions/7.png" width = 100% height = 100% div align=center/>
 Maker detect structural features (CDS, repeat, mRNA, exon, 5’ UTR, etc.), in my case CDS are more reliable priori, since there might be intron. EggNOGmapper predicts functional annotation of predicted sequences.    
 
 For CDS I detected 1439. I didn’t detect the same number, due to: My assembly quality is worse than paper. I didn’t use protein as input in the first round of MAKER. I abandon MAKER result with trained snaphmm and AUGUSTUS and use the untrained one, which is not correct. Though I didn’t see the gene number of contig 6 in paper, I think I get far more CDS than the paper, because some of them should be masked in the following MAKER rounds.     
@@ -81,13 +81,13 @@ There are many methods to evaluate structural annotation, such as ‘sn’, ‘s
 I think different structural annotation software may use different pipeline, for different usages. The pipeline of annotating prokaryote and eukaryote can be different due to exon/intron, different promoter, etc. Also, different software may use different training set or model. If choose the wrong pipeline the result could be significantly different. But if using the suitable ones, the overall result should be the same.
 
 
-<img src="https://github.com/Jiarong000/Genome_Analysis/blob/master/Result/NEGLECT/Picture%20for%20Mannual%20Questions/8.png" width = 70% height = 70% div align=center/>
+<img src="https://github.com/Jiarong000/Genome_Analysis/blob/master/Result/NEGLECT/Picture%20for%20Mannual%20Questions/8.png" width = 100% height = 100% div align=center/>
 [Didn’t have this task in Paper 5.]
-<img src="https://github.com/Jiarong000/Genome_Analysis/blob/master/Result/NEGLECT/Picture%20for%20Mannual%20Questions/9.png" width = 70% height = 70% div align=center/>
+<img src="https://github.com/Jiarong000/Genome_Analysis/blob/master/Result/NEGLECT/Picture%20for%20Mannual%20Questions/9.png" width = 100% height = 100% div align=center/>
 [Didn’t have this task in Paper 5.]
 
 
-<img src="https://github.com/Jiarong000/Genome_Analysis/blob/master/Result/NEGLECT/Picture%20for%20Mannual%20Questions/10.png" width = 70% height = 70% div align=center/>
+<img src="https://github.com/Jiarong000/Genome_Analysis/blob/master/Result/NEGLECT/Picture%20for%20Mannual%20Questions/10.png" width = 100% height = 100% div align=center/>
 Use samtools to analysis the DNA Illumina’s bam file, result shows that 97.40% reads mapped back.   
 
 On technical level, assembly quality may cause this, such as the assembly of untrimmed or low-quality reads. Also, the quality of RNA reads. On the other hand, intron/exon and alternative splicing may cause this, but only happen in eukaryotic projects.   
@@ -101,14 +101,14 @@ The difference of coverage across genome can caused by the differential expressi
 I see it in IGV, find some sites have more coverage than others.
 
 
-<img src="https://github.com/Jiarong000/Genome_Analysis/blob/master/Result/NEGLECT/Picture%20for%20Mannual%20Questions/11.png" width = 70% height = 70% div align=center/>
+<img src="https://github.com/Jiarong000/Genome_Analysis/blob/master/Result/NEGLECT/Picture%20for%20Mannual%20Questions/11.png" width = 100% height = 100% div align=center/>
 BAM file is the compressed binary representation of the SAM file, they contain the same information. SAM format consists of a header (started with @) and an alignment section (11 strings separated by tab).    
 
 [Didn’t count SNPs in paper 5. But according to the samtool’s GitHub, ‘VCF contains meta-information lines, a header line, and then data lines each containing information about a position in the genome.’ And BCF is the compressed.]
 
 
-<img src="https://github.com/Jiarong000/Genome_Analysis/blob/master/Result/NEGLECT/Picture%20for%20Mannual%20Questions/12.png" width = 70% height = 70% div align=center/>
+<img src="https://github.com/Jiarong000/Genome_Analysis/blob/master/Result/NEGLECT/Picture%20for%20Mannual%20Questions/12.png" width = 100% height = 100% div align=center/>
 
 
 
-<img src="https://github.com/Jiarong000/Genome_Analysis/blob/master/Result/NEGLECT/Picture%20for%20Mannual%20Questions/13.png" width = 70% height = 70% div align=center/>
+<img src="https://github.com/Jiarong000/Genome_Analysis/blob/master/Result/NEGLECT/Picture%20for%20Mannual%20Questions/13.png" width = 100% height = 100% div align=center/>
