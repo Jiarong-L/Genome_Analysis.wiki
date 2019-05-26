@@ -21,4 +21,14 @@ In this lab project, student try to assemble the genome and transcriptom of D. z
 # 4 Result
 ## Reads trimming and Quality check
 ![fastqc](https://github.com/Jiarong000/Genome_Analysis/blob/master/Result/NEGLECT/Picture%20for%20Report/fastq.PNG)
-Pictures above shows the summary of FastQC. As can see, The quality of 
+Pictures above shows the summary of FastQC. As can see, sequence quality of the RNA’s Illumina reads has been improved after trimming, but the read length distribution disturbed. And content distribution (Per Base Sequence Content, Per Base GC Content) is not improved, possibly caused by overrepresented sequence due to bias in PCR replicate, or it could also due to the real differential expression of RNA.    
+
+The quality of DNA’s Illumina reads is nice.    
+## K-mer and genome size
+![jellyfish](https://github.com/Jiarong000/Genome_Analysis/blob/master/Result/NEGLECT/Picture%20for%20Report/jellyfish.PNG)
+The genome size according to [paper](https://www.ncbi.nlm.nih.gov/Traces/wgs/NSDW01?display=contigs) is 27M, so both results not correct. The length of k-mer seems to affect the result seriously, too large k-mer makes matching hard and lose information, while too short k-mer seems to count in the false ones. According to FastQC, my DNA Illumina reads’ quality is fine, the error may come from selecting the wrong k-mer size.     
+Also, my plot also seems weird, both with large and small k-mer. I think it is because I’m only use part of the genome (scaffold 6).   
+## Genome Assembly & Polish & Quality Check
+CANU’s draft genome includes 659 contigs, with a total length of 35452764 bp. 97.40% illumina reads mapped back to the draft genome (before Pilon), but Pilon didn’t improve the assembly quality.    
+
+The assembly quality is checked using QUAST, the below plot shows that my assembly have too much 'noise'. One execuse is not using the whole genome, maybe integrated genes from other scaffold. Or due to less coverage than in paper. Also, as mentioned in paper, CANU didn't give good result so the auther turn to FALCON.
