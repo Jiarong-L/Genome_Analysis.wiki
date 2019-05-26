@@ -35,3 +35,15 @@ The assembly quality is checked using QUAST, the below plot shows that my assemb
 ![QUAST](https://github.com/Jiarong000/Genome_Analysis/blob/master/Result/NEGLECT/Picture%20for%20Report/03_Quast.PNG)
 
 ## Transcriptome Assembly & Quality Check
+Tophat shows that 90%-95% reads mapped to genome’s assembly. And get a N50 of 3145, which I think is fine (but I can't find N50 for transcriptome of scaffold 6 of paper).   
+
+## Annotation
+Fail to do training (snaphmm & AUGUSTUS will mask all CDS) for functional annotation, maybe due to the poor quality of my assembly, also could be not integrating protein as an input of the first round.   
+Functional annotation generates gff file, use this to construct 'export.aa' (contains all possible protein sequence), upload to eggnogdb and get a [result](http://eggnogdb.embl.de/#/app/emapper?jobname=MM_8IFoTk).   
+
+## Statistical analyses
+Use Htseq to count the CDS number in gff file and analyse with Deseq2 package in R.    
+The below PCA plot and the overal heatmap shows the fruit part and non-fruit part have quite different gene expression pattern. Also, in the same tissue, there are more expressed genes and less expressed genes.
+![pca_heatmap](https://github.com/Jiarong000/Genome_Analysis/blob/master/Result/NEGLECT/Picture%20for%20Report/pca_heat.PNG)
+The below heatmap shows the top 15 differentially expressed genes.
+![top15](https://github.com/Jiarong000/Genome_Analysis/blob/master/Result/NEGLECT/Picture%20for%20Report/15gene.PNG)
