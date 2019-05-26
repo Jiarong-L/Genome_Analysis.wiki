@@ -47,3 +47,4 @@ The below PCA plot and the overal heatmap shows the fruit part and non-fruit par
 ![pca_heatmap](https://github.com/Jiarong000/Genome_Analysis/blob/master/Result/NEGLECT/Picture%20for%20Report/pca_heat.PNG)
 The below heatmap shows the top 15 differentially expressed genes.
 ![top15](https://github.com/Jiarong000/Genome_Analysis/blob/master/Result/NEGLECT/Picture%20for%20Report/15gene.PNG)
+# 5 Discussion
