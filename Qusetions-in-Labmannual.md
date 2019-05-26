@@ -49,7 +49,7 @@ I didn’t see any in my CANU output fasta, but there could be: U (for RNA), R (
 
 N50 means the sequence length of the shortest contig at 50% of the total genome length. N90 is 90%. Longer N50 may indicate a better assembly quality, but it’s not absolute. When summarizing quality, a fine way might be to compare with the ‘correct assembly’, but it usually doesn’t exist. So, it is better to combine the result of every measurement together.     
 
-My assembly is similar to the reference assembly, but have some ‘noise’ around. It could due to the different assembly tools, also could due to different coverage.     
+My assembly is similar to the reference assembly, but have too much ‘noise’ around. It could due to a different assembly tools, also could due to less coverage, also could due to the fact that I'm using part of the genome (maybe there's genes from other scaffold, and generated in my scaffold).     
 
 I think my assembly is worse than the public one, because in paper the researchers tried CANU (I’m using that) but found a poor quality, than they turn to another tool. Also, in my trial, the polish tool Pilon doesn’t improve the assembly. And my coverage is far more less than that in paper.     
 
