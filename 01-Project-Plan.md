@@ -43,7 +43,8 @@ Work flow see: [Link](https://github.com/Jiarong000/Genome_Analysis/blob/master/
 * Function Annotation report
 * Differential expression report
 ## 5 Data Management
-See : [Link](https://github.com/Jiarong000/Genome_Analysis/blob/master/data/Data_Management.png)
+![Data Management](https://github.com/Jiarong000/Genome_Analysis/blob/master/data/Data_Management.png)
+
 ## 6 Time scale
 Follow the timeline in Appendix III of LabManual. Do Analusys according to the order in '3 Analysys to do'. Working both within and outside lab time.
 ## 7 References
