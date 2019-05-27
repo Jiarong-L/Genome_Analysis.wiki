@@ -47,4 +47,15 @@ The below PCA plot and the overal heatmap shows the fruit part and non-fruit par
 ![pca_heatmap](https://github.com/Jiarong000/Genome_Analysis/blob/master/Result/NEGLECT/Picture%20for%20Report/pca_heat.PNG)
 The below heatmap shows the top 15 differentially expressed genes.
 ![top15](https://github.com/Jiarong000/Genome_Analysis/blob/master/Result/NEGLECT/Picture%20for%20Report/15gene.PNG)
+And below listed some possibly shared genes:
+* serine threonine-protein phosphatase
+* Vesicle-associated membrane family protein
+* RNA recognition motif. (a.k.a. RRM, RBD, or RNP domain)
+* Hydroxyproline-rich glycoprotein family protein
+* 30S ribosomal protein
+* Cytochrome p450
+* Protein of unknown function (DUF1336)
+* heat shock protein
+* zinc finger protein
+* 66 kDa stress
 # 5 Discussion
