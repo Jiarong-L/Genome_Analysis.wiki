@@ -65,11 +65,13 @@ I think my assembly is worse than the public one, because in paper the researche
 <img src="https://github.com/Jiarong000/Genome_Analysis/blob/master/Result/NEGLECT/Picture%20for%20Mannual%20Questions/6.png" width = 100% height = 100% div align=center/>
 [Didn’t have this task in Paper 5.]
 
-<img src="https://github.com/Jiarong000/Genome_Analysis/blob/master/Result/NEGLECT/Picture%20for%20Mannual%20Questions/7.png" width = 100% height = 100% div align=center/>
+<img src="https://github.com/Jiarong000/Genome_Analysis/blob/master/Result/NEGLECT/Picture%20for%20Mannual%20Questions/7.png" width = 100% height = 100% div align=center/>   
+
 Maker detect structural features (CDS, repeat, mRNA, exon, 5’ UTR, etc.), in my case CDS are more reliable priori, since there might be intron. EggNOGmapper predicts functional annotation of predicted sequences.    
+    
 
 For CDS I detected 1439. I didn’t detect the same number, due to: My assembly quality is worse than paper. I didn’t use protein as input in the first round of MAKER. I abandon MAKER result with trained snaphmm and AUGUSTUS and use the untrained one, which is not correct. Though I didn’t see the gene number of contig 6 in paper, I think I get far more CDS than the paper, because some of them should be masked in the following MAKER rounds.     
-
+    
 Functional annotation is more difficult in eukaryotic, partly due to alternative splicing (and sometimes undetected introns), which could not be detected via blast.     
 
 I grep 1444 CDS from my gff file, 1061 sequence but only 1012 can be annotated.   
@@ -87,7 +89,8 @@ I think different structural annotation software may use different pipeline, for
 [Didn’t have this task in Paper 5.]
 
 
-<img src="https://github.com/Jiarong000/Genome_Analysis/blob/master/Result/NEGLECT/Picture%20for%20Mannual%20Questions/10.png" width = 100% height = 100% div align=center/>
+<img src="https://github.com/Jiarong000/Genome_Analysis/blob/master/Result/NEGLECT/Picture%20for%20Mannual%20Questions/10.png" width = 100% height = 100% div align=center/>   
+
 Use samtools to analysis the DNA Illumina’s bam file, result shows that 97.40% reads mapped back.   
 
 On technical level, assembly quality may cause this, such as the assembly of untrimmed or low-quality reads. Also, the quality of RNA reads. On the other hand, intron/exon and alternative splicing may cause this, but only happen in eukaryotic projects.   
@@ -101,23 +104,32 @@ The difference of coverage across genome can caused by the differential expressi
 I see it in IGV, find some sites have more coverage than others.
 
 
-<img src="https://github.com/Jiarong000/Genome_Analysis/blob/master/Result/NEGLECT/Picture%20for%20Mannual%20Questions/11.png" width = 100% height = 100% div align=center/>
-BAM file is the compressed binary representation of the SAM file, they contain the same information. SAM format consists of a header (started with @) and an alignment section (11 strings separated by tab).    
+<img src="https://github.com/Jiarong000/Genome_Analysis/blob/master/Result/NEGLECT/Picture%20for%20Mannual%20Questions/11.png" width = 100% height = 100% div align=center/>   
 
+BAM file is the compressed binary representation of the SAM file, they contain the same information. SAM format consists of a header (started with @) and an alignment section (11 strings separated by tab).    
+   
 [Didn’t count SNPs in paper 5. But according to the samtool’s GitHub, ‘VCF contains meta-information lines, a header line, and then data lines each containing information about a position in the genome.’ And BCF is the compressed.]
 
 
-<img src="https://github.com/Jiarong000/Genome_Analysis/blob/master/Result/NEGLECT/Picture%20for%20Mannual%20Questions/12.png" width = 100% height = 100% div align=center/>
+<img src="https://github.com/Jiarong000/Genome_Analysis/blob/master/Result/NEGLECT/Picture%20for%20Mannual%20Questions/12.png" width = 100% height = 100% div align=center/>    
+
 The distribution is far from normal distribution, so need to be normalized. Htseq counted out 1444 model, but extracted protein only contains 1012 model, so obviously there could be some unexpressed. I think one count indicates an express, but it depends on the balance between finding out rare gene expression or avoiding counting in the error of highly expressed gene.     
+   
 [Didn’t have metagenome task in Paper 5.]
 
 
 <img src="https://github.com/Jiarong000/Genome_Analysis/blob/master/Result/NEGLECT/Picture%20for%20Mannual%20Questions/13.png" width = 100% height = 100% div align=center/>
-  
-In my case, it could be due to using part of the gene instead of the whole genome. Maybe scaffold 6 contains gene clusters that is important/unimportant of fruit metabolism. Also, could due to my assembly quality and not collapse the models (which codes for the same protein) before using Deseq2.    
+     
+In my case, it could be due to using part of the gene instead of the whole genome. Maybe scaffold 6 contains gene clusters that is important/unimportant of fruit metabolism. Also, could due to my assembly quality and not collapse the models (which codes for the same protein) before using Deseq2.   
+     
 Based on the variance.     
+    
 Low p-value in this case may indicate a possible differential expression. (usually set α=0.05 or 0.01, if p<α, against H0). For example, to rank the result by p-value, and select modules with p<0.01 as differentially expressed, vice versa.     
+     
 P-value is the probability to observe the outcome (or something more extreme) given that H0 is true. Usually compare p-value to α-level (probability to reject a true H0, or ‘false positive rate’).   Q-value can be considered as the p-value adjusted for false discovery rate (the proportion of false positives among all positive results) in multiple hypothesis tests, rejecting H0 for tests with q-value less than some threshold.  For a single test we can use p-value, but for multiple tests of small samples (like in this project) we can use q-value.      
-Yes, I did the normalization using ‘rlog()’. This is provided by R, we need to manually call this step.      
-Statistical Power=1 – β, where β is the probability to accept a false H0. To reduce β, we can increase the sample size. Or, when the effect size is large, β may also reduce.      
+     
+Yes, I did the normalization using ‘rlog()’. This is provided by R, we need to manually call this step.    
+       
+Statistical Power=1 – β, where β is the probability to accept a false H0. To reduce β, we can increase the sample size. Or, when the effect size is large, β may also reduce.     
+      
 [Didn’t have metagenome task in Paper 5.]
