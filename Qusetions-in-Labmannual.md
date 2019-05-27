@@ -108,6 +108,7 @@ BAM file is the compressed binary representation of the SAM file, they contain t
 
 
 <img src="https://github.com/Jiarong000/Genome_Analysis/blob/master/Result/NEGLECT/Picture%20for%20Mannual%20Questions/12.png" width = 100% height = 100% div align=center/>
+The distribution is far from normal distribution, so need to be normalized. Htseq counted out 1444 model, but extracted protein only contains 1012 model, so obviously there could be some unexpressed. I think one count indicates an express, but it depends on the balance between finding out rare gene expression or avoiding counting in the error of highly expressed gene.     
 
 
 
