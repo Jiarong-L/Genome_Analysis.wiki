@@ -58,4 +58,7 @@ And below listed some possibly shared genes:
 * heat shock protein
 * zinc finger protein
 * 66 kDa stress
+## IGV
+Take a look at my assembly and genome, looks like below. There are part that covered by many reads, also are parts where no reads aligned to. 
+![IGV](https://github.com/Jiarong000/Genome_Analysis/blob/master/Result/IGV.PNG)
 # 5 Discussion
