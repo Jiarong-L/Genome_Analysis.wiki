@@ -109,7 +109,15 @@ BAM file is the compressed binary representation of the SAM file, they contain t
 
 <img src="https://github.com/Jiarong000/Genome_Analysis/blob/master/Result/NEGLECT/Picture%20for%20Mannual%20Questions/12.png" width = 100% height = 100% div align=center/>
 The distribution is far from normal distribution, so need to be normalized. Htseq counted out 1444 model, but extracted protein only contains 1012 model, so obviously there could be some unexpressed. I think one count indicates an express, but it depends on the balance between finding out rare gene expression or avoiding counting in the error of highly expressed gene.     
-
+[Didn’t have metagenome task in Paper 5.]
 
 
 <img src="https://github.com/Jiarong000/Genome_Analysis/blob/master/Result/NEGLECT/Picture%20for%20Mannual%20Questions/13.png" width = 100% height = 100% div align=center/>
+  
+In my case, it could be due to using part of the gene instead of the whole genome. Maybe scaffold 6 contains gene clusters that is important/unimportant of fruit metabolism. Also, could due to my assembly quality and not collapse the models (which codes for the same protein) before using Deseq2.    
+Based on the variance.     
+Low p-value in this case may indicate a possible differential expression. (usually set α=0.05 or 0.01, if p<α, against H0). For example, to rank the result by p-value, and select modules with p<0.01 as differentially expressed, vice versa.     
+P-value is the probability to observe the outcome (or something more extreme) given that H0 is true. Usually compare p-value to α-level (probability to reject a true H0, or ‘false positive rate’).   Q-value can be considered as the p-value adjusted for false discovery rate (the proportion of false positives among all positive results) in multiple hypothesis tests, rejecting H0 for tests with q-value less than some threshold.  For a single test we can use p-value, but for multiple tests of small samples (like in this project) we can use q-value.      
+Yes, I did the normalization using ‘rlog()’. This is provided by R, we need to manually call this step.      
+Statistical Power=1 – β, where β is the probability to accept a false H0. To reduce β, we can increase the sample size. Or, when the effect size is large, β may also reduce.      
+[Didn’t have metagenome task in Paper 5.]
