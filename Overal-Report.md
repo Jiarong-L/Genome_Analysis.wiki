@@ -65,3 +65,8 @@ There are cytochrome P450 in my shared and differentially expression. So, I sear
 Take a look at my assembly and genome, looks like below. There are part that covered by many reads, also are parts where no reads aligned to. 
 ![IGV](https://github.com/Jiarong000/Genome_Analysis/blob/master/Result/IGV.PNG)
 # 5 Discussion
+Take a look at the top 15 differentially expressed gene, they are coding for both regulatory protein and enzyme, I didn’t see clear pattern between those two kinds of genes, but there should be a logic: Different expression level of regulatory protein regulate the expression of enzyme/structure protein via pathways, hence different parts of Durian have different chemical composition and structure.      
+
+Then switch to genes with similar expression levels. They code for some conserved protein (to maintain the structure, to start DNA replication/transcription, .etc.), enzyme related to basic metabolite processes, proteins for resisting stressed environment and others. This part of genes counts for the majority.    
+
+Also, I should mention that my result is not trustable. From the assembly step I gain a lot of errors, which affects the following steps because they rely on the assembled genome. And during structural annotation I failed to do training and add protein information in, which could result both false positive and false negative errors. At last, I count reads by different model, though I should count them by protein name. By every step error accumulated and iterated, but I think I can improve it by using FALCON to assembly the genome, it used error correction steps (repeat masking, pre-assembler) and may significantly improve the quality.     
