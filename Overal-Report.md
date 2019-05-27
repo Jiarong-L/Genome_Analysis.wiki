@@ -57,7 +57,9 @@ And below listed some possibly shared genes:
 * Protein of unknown function (DUF1336)
 * heat shock protein
 * zinc finger protein
-* 66 kDa stress
+* 66 kDa stress     
+There are cytochrome P450 in my shared and differentially expression. So, I search for it in my functional annotation list, and find hits of cytochrome P450 of different organisms (see below). If it’s the same gene with different splicing or just due to my unprecise structural annotation, the expression analyses of this gene is questioned. And there could be the same status happened on other genes. Currently I fail to solve this, maybe I should replace the module name by coding name before I use Deseq2.
+![P450](https://github.com/Jiarong000/Genome_Analysis/blob/master/Result/NEGLECT/Picture%20for%20Report/P450.PNG)
 ## IGV
 Take a look at my assembly and genome, looks like below. There are part that covered by many reads, also are parts where no reads aligned to. 
 ![IGV](https://github.com/Jiarong000/Genome_Analysis/blob/master/Result/IGV.PNG)
