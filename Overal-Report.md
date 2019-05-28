@@ -31,7 +31,7 @@ Also, my plot also seems weird, both with large and small k-mer. I think it is b
 ## Genome Assembly & Polish & Quality Check
 CANU’s draft genome includes 659 contigs, with a total length of 35452764 bp. 97.40% illumina reads mapped back to the draft genome (before Pilon), but Pilon didn’t improve the assembly quality.    
 
-The assembly quality is checked using QUAST, the below plot shows that my assembly have too much 'noise'. One execuse is not using the whole genome, maybe integrated genes from other scaffold. Or due to less coverage than in paper. Also, as mentioned in paper, CANU didn't give good result so the auther turn to FALCON.
+The assembly quality is checked using QUAST, the below plot shows that my assembly have too much 'noise'. One execuse is not using the whole genome, maybe integrated genes from other scaffold. Or due to less coverage than in paper. Also, as mentioned in paper, CANU didn't give good result so the auther turn to FALCON (which provides some pre-assembly and repeat masking steps).
 ![QUAST](https://github.com/Jiarong000/Genome_Analysis/blob/master/Result/NEGLECT/Picture%20for%20Report/03_Quast.PNG)
 
 ## Transcriptome Assembly & Quality Check
