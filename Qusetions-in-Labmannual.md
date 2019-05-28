@@ -128,7 +128,7 @@ Low p-value in this case may indicate a possible differential expression. (usual
      
 P-value is the probability to observe the outcome (or something more extreme) given that H0 is true. Usually compare p-value to α-level (probability to reject a true H0, or ‘false positive rate’).   Q-value can be considered as the p-value adjusted for false discovery rate (the proportion of false positives among all positive results) in multiple hypothesis tests, rejecting H0 for tests with q-value less than some threshold.  For a single test we can use p-value, but for multiple tests of small samples (like in this project) we can use q-value.      
      
-Yes, I did the normalization using ‘rlog()’. This is provided by R, we need to manually call this step.    
+Yes, I did the normalization using ‘rlog()’. This is provided by R, we need to manually call this step. Mention that log to fold change is to make 0.5->1 the same as 1->2, since expression is usually increase in double or triple, etc.    
        
 Statistical Power=1 – β, where β is the probability to accept a false H0. To reduce β, we can increase the sample size. Or, when the effect size is large, β may also reduce.     
       
