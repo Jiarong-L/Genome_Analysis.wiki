@@ -1,7 +1,6 @@
 # 1 Introduction
 In this lab project, student try to assemble the genome and transcriptom of D. zibethinus Musang King cultivar, do annotation and differential expression analyses, then try to explain the biological meaning of the results.
 # 2 Data
-note: illumina reads using non-stranded method
 ##### illumina_data: - Musang King fruit stalk  paired/unpaired, forword/backword
 * SRR6058604_scaffold_06.1P.fastq.gz 
 * SRR6058604_scaffold_06.1U.fastq.gz  
@@ -9,7 +8,7 @@ note: illumina reads using non-stranded method
 * SRR6058604_scaffold_06.2U.fastq.gz  
 ##### pacbio_data: - Musang King fruit stalk
 * SRR6037732_scaffold_06.fq.gz
-##### transcriptome (RNA-seq of Durio zibethinus Musang King): 
+##### transcriptome (non-stranded illumina reads of RNA-seq of Durio zibethinus Musang King): 
 * trimmed
   * SRR6040092_scaffold_06.1.fastq.gz, SRR6040092_scaffold_06.2.fastq.gz   - leaf
   * SRR6040097_scaffold_06.1.fastq.gz, SRR6040097_scaffold_06.2.fastq.gz   - aril 3
